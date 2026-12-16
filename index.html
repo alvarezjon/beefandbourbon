@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Men's Beef & Bourbon Night | Trinity Lutheran Church – Villa Park, IL</title>
+  <meta name="description" content="Annual Men's Beef & Bourbon Night hosted by Trinity Lutheran Church, Villa Park IL. Every World Whiskey Day – 3rd Saturday in May. Grill your own ribeye, 25+ top-shelf bourbons, great fellowship, and a cause that matters.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Oswald:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --ink:       #0f0c08;
+      --charcoal:  #1a1612;
+      --ember:     #c0410a;
+      --amber:     #d4831a;
+      --gold:      #c9a84c;
+      --cream:     #f5efe4;
+      --stone:     #9b8f7e;
+      --white:     #fdfaf5;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--ink);
+      color: var(--cream);
+      font-family: 'Libre Baskerville', Georgia, serif;
+      overflow-x: hidden;
+    }
+
+    /* ─── NAV ─────────────────────────────────────────────── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 2.5rem;
+      background: linear-gradient(to bottom, rgba(10,8,5,0.95), transparent);
+      transition: background 0.3s;
+    }
+    nav.scrolled {
+      background: rgba(10,8,5,0.97);
+      border-bottom: 1px solid rgba(201,168,76,0.15);
+    }
+    .nav-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.15rem;
+      font-weight: 900;
+      color: var(--gold);
+      letter-spacing: 0.04em;
+      text-decoration: none;
+    }
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+    .nav-links a {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--cream);
+      text-decoration: none;
+      opacity: 0.8;
+      transition: opacity 0.2s, color 0.2s;
+    }
+    .nav-links a:hover { opacity: 1; color: var(--gold); }
+    .nav-cta {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--ink);
+      background: var(--gold);
+      padding: 0.5rem 1.25rem;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .nav-cta:hover { background: var(--amber); }
+
+    /* ─── HERO ────────────────────────────────────────────── */
+    .hero {
+      position: relative;
+      height: 100vh;
+      min-height: 680px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      overflow: hidden;
+    }
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('IMG_5845.jpg');
+      background-size: cover;
+      background-position: center 30%;
+      transform: scale(1.05);
+      animation: heroZoom 18s ease-in-out infinite alternate;
+    }
+    @keyframes heroZoom {
+      from { transform: scale(1.05); }
+      to   { transform: scale(1.12); }
+    }
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(
+        to bottom,
+        rgba(10,8,5,0.35) 0%,
+        rgba(10,8,5,0.55) 50%,
+        rgba(10,8,5,0.85) 100%
+      );
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 0 1.5rem;
+      animation: fadeUp 1.2s ease both;
+    }
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(32px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .hero-eyebrow {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 1.25rem;
+    }
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(3rem, 8vw, 7rem);
+      font-weight: 900;
+      line-height: 0.92;
+      color: var(--white);
+      margin-bottom: 0.4em;
+    }
+    .hero-title span { color: var(--gold); }
+    .hero-title em {
+      font-style: italic;
+      color: var(--ember);
+    }
+    .hero-sub {
+      font-size: clamp(1rem, 2vw, 1.2rem);
+      color: rgba(245,239,228,0.8);
+      margin-bottom: 2.5rem;
+      font-style: italic;
+    }
+    .hero-badges {
+      display: flex;
+      gap: 1.5rem;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 2.5rem;
+    }
+    .badge {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--cream);
+      border: 1px solid rgba(201,168,76,0.4);
+      padding: 0.45rem 1rem;
+    }
+    .hero-btns {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+    .btn-primary {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink);
+      background: var(--gold);
+      padding: 0.9rem 2.5rem;
+      text-decoration: none;
+      display: inline-block;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .btn-primary:hover { background: var(--amber); transform: translateY(-2px); }
+    .btn-ghost {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--cream);
+      border: 1px solid rgba(245,239,228,0.4);
+      padding: 0.9rem 2.5rem;
+      text-decoration: none;
+      display: inline-block;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+    .hero-scroll {
+      position: absolute;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4rem;
+      animation: bounce 2.5s ease-in-out infinite;
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50% { transform: translateX(-50%) translateY(6px); }
+    }
+    .hero-scroll span {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.6rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(245,239,228,0.5);
+    }
+    .hero-scroll svg { opacity: 0.4; }
+
+    /* ─── SECTION UTILITY ─────────────────────────────────── */
+    section { padding: 5rem 1.5rem; }
+    .container { max-width: 1100px; margin: 0 auto; }
+    .section-label {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.68rem;
+      font-weight: 500;
+      letter-spacing: 0.28em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.75rem;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .section-label::before {
+      content: '';
+      display: inline-block;
+      width: 2rem;
+      height: 1px;
+      background: var(--gold);
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 900;
+      line-height: 1.1;
+      color: var(--white);
+      margin-bottom: 1.5rem;
+    }
+    .section-title em { font-style: italic; color: var(--gold); }
+    .section-body {
+      font-size: 1.05rem;
+      line-height: 1.8;
+      color: rgba(245,239,228,0.75);
+      max-width: 640px;
+    }
+
+    /* ─── DIVIDER ─────────────────────────────────────────── */
+    .divider {
+      width: 100%;
+      height: 1px;
+      background: linear-gradient(to right, transparent, rgba(201,168,76,0.3), transparent);
+      margin: 0 auto;
+    }
+
+    /* ─── WHAT TO EXPECT ─────────────────────────────────── */
+    .expect { background: var(--charcoal); }
+    .expect-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      margin-top: 3.5rem;
+    }
+    .expect-photo {
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+    }
+    .expect-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+    .expect-photo:hover img { transform: scale(1.04); }
+    .expect-photo-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(10,8,5,0.75) 0%, transparent 55%);
+      pointer-events: none;
+    }
+    .expect-photo-label {
+      position: absolute;
+      bottom: 1.25rem;
+      left: 1.25rem;
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .expect-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+    .expect-card {
+      padding: 2.25rem 2rem;
+      border: 1px solid rgba(201,168,76,0.1);
+      position: relative;
+      overflow: hidden;
+      transition: background 0.25s;
+    }
+    .expect-card:hover { background: rgba(201,168,76,0.04); }
+    .expect-card-icon {
+      font-size: 2rem;
+      margin-bottom: 0.75rem;
+      display: block;
+    }
+    .expect-card h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 0.5rem;
+    }
+    .expect-card p {
+      font-size: 0.88rem;
+      line-height: 1.7;
+      color: rgba(245,239,228,0.6);
+    }
+
+    /* ─── PHOTO STRIP ─────────────────────────────────────── */
+    .photo-strip {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 4px;
+      padding: 0;
+    }
+    .photo-strip-item {
+      aspect-ratio: 1;
+      overflow: hidden;
+      cursor: pointer;
+    }
+    .photo-strip-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease, filter 0.3s ease;
+      filter: brightness(0.85);
+    }
+    .photo-strip-item:hover img {
+      transform: scale(1.07);
+      filter: brightness(1);
+    }
+
+    /* ─── EVENT DETAILS ───────────────────────────────────── */
+    .details { background: var(--ink); }
+    .details-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+    .detail-block {
+      margin-bottom: 2.25rem;
+    }
+    .detail-block dt {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.68rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.4rem;
+    }
+    .detail-block dd {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.25rem;
+      color: var(--white);
+      line-height: 1.4;
+    }
+    .detail-block dd small {
+      display: block;
+      font-family: 'Libre Baskerville', serif;
+      font-size: 0.85rem;
+      color: rgba(245,239,228,0.55);
+      font-style: italic;
+      margin-top: 0.2rem;
+    }
+    .ticket-box {
+      background: var(--charcoal);
+      border: 1px solid rgba(201,168,76,0.25);
+      padding: 2.5rem;
+      position: sticky;
+      top: 5rem;
+    }
+    .ticket-price {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.5rem;
+      font-weight: 900;
+      color: var(--gold);
+      line-height: 1;
+      margin-bottom: 0.25rem;
+    }
+    .ticket-price sup {
+      font-size: 1.5rem;
+      vertical-align: top;
+      margin-top: 0.5rem;
+    }
+    .ticket-per {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--stone);
+      margin-bottom: 1.75rem;
+    }
+    .ticket-includes {
+      list-style: none;
+      margin-bottom: 2rem;
+    }
+    .ticket-includes li {
+      font-size: 0.9rem;
+      color: rgba(245,239,228,0.75);
+      padding: 0.55rem 0;
+      border-bottom: 1px solid rgba(245,239,228,0.07);
+      display: flex;
+      gap: 0.6rem;
+      align-items: flex-start;
+      line-height: 1.5;
+    }
+    .ticket-includes li::before {
+      content: '✦';
+      color: var(--gold);
+      font-size: 0.6rem;
+      margin-top: 0.25rem;
+      flex-shrink: 0;
+    }
+    .btn-register {
+      display: block;
+      width: 100%;
+      text-align: center;
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.9rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--ink);
+      background: var(--gold);
+      padding: 1.1rem;
+      text-decoration: none;
+      transition: background 0.2s;
+    }
+    .btn-register:hover { background: var(--amber); }
+
+    /* ─── CAUSE ───────────────────────────────────────────── */
+    .cause {
+      background: var(--charcoal);
+      position: relative;
+      overflow: hidden;
+    }
+    .cause::before {
+      content: '';
+      position: absolute;
+      top: 0; right: 0;
+      width: 50%;
+      height: 100%;
+      background-image: url('IMG_5862.jpg');
+      background-size: cover;
+      background-position: center;
+      opacity: 0.12;
+    }
+    .cause-layout {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+    .cause-split {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+    .cause-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 1.5rem;
+    }
+    .cause-pct {
+      font-family: 'Playfair Display', serif;
+      font-size: 3rem;
+      font-weight: 900;
+      color: var(--gold);
+      line-height: 1;
+      flex-shrink: 0;
+      min-width: 4.5rem;
+    }
+    .cause-desc h4 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.9rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--white);
+      margin-bottom: 0.3rem;
+    }
+    .cause-desc p {
+      font-size: 0.88rem;
+      line-height: 1.65;
+      color: rgba(245,239,228,0.6);
+    }
+    .cause-photo-wrap {
+      position: relative;
+    }
+    .cause-photo-wrap img {
+      width: 100%;
+      height: 420px;
+      object-fit: cover;
+      object-position: center 30%;
+    }
+    .cause-photo-wrap::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border: 1px solid rgba(201,168,76,0.2);
+      pointer-events: none;
+    }
+
+    /* ─── GALLERY ─────────────────────────────────────────── */
+    .gallery { background: var(--ink); }
+    .gallery-mosaic {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      grid-template-rows: 240px 240px 240px;
+      gap: 6px;
+      margin-top: 3rem;
+    }
+    .gm-1 { grid-column: 1 / 6; grid-row: 1 / 3; }
+    .gm-2 { grid-column: 6 / 9; grid-row: 1 / 2; }
+    .gm-3 { grid-column: 9 / 13; grid-row: 1 / 2; }
+    .gm-4 { grid-column: 6 / 10; grid-row: 2 / 3; }
+    .gm-5 { grid-column: 10 / 13; grid-row: 2 / 3; }
+    .gm-6 { grid-column: 1 / 5; grid-row: 3 / 4; }
+    .gm-7 { grid-column: 5 / 9; grid-row: 3 / 4; }
+    .gm-8 { grid-column: 9 / 13; grid-row: 3 / 4; }
+    .gallery-item {
+      overflow: hidden;
+      position: relative;
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+    .gallery-item:hover img { transform: scale(1.06); }
+
+    /* ─── SPONSORS ────────────────────────────────────────── */
+    .sponsors { background: var(--charcoal); }
+    .sponsor-intro {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+      margin-bottom: 4rem;
+    }
+    .sponsor-tiers {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      background: rgba(201,168,76,0.12);
+      border: 1px solid rgba(201,168,76,0.12);
+    }
+    .tier {
+      background: var(--charcoal);
+      padding: 2rem 1.5rem;
+      position: relative;
+    }
+    .tier.featured {
+      background: rgba(201,168,76,0.06);
+    }
+    .tier.featured::before {
+      content: 'Most Popular';
+      position: absolute;
+      top: -1px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.6rem;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--ink);
+      background: var(--gold);
+      padding: 0.2rem 0.75rem;
+    }
+    .tier-name {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.6rem;
+    }
+    .tier-title {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.5rem;
+      font-weight: 900;
+      color: var(--white);
+      margin-bottom: 1.25rem;
+    }
+    .tier-price {
+      font-family: 'Oswald', sans-serif;
+      font-size: 1.8rem;
+      color: var(--gold);
+      font-weight: 600;
+      margin-bottom: 1.5rem;
+      line-height: 1;
+    }
+    .tier-price small {
+      font-size: 0.75rem;
+      color: var(--stone);
+      display: block;
+      font-weight: 400;
+      letter-spacing: 0.08em;
+      margin-top: 0.2rem;
+    }
+    .tier-perks {
+      list-style: none;
+    }
+    .tier-perks li {
+      font-size: 0.82rem;
+      color: rgba(245,239,228,0.65);
+      padding: 0.4rem 0;
+      border-bottom: 1px solid rgba(245,239,228,0.06);
+      display: flex;
+      gap: 0.5rem;
+      align-items: flex-start;
+      line-height: 1.4;
+    }
+    .tier-perks li::before {
+      content: '–';
+      color: var(--gold);
+      flex-shrink: 0;
+    }
+    .current-sponsors {
+      margin-top: 3rem;
+    }
+    .current-sponsors h3 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--stone);
+      margin-bottom: 1.25rem;
+      text-align: center;
+    }
+    .sponsor-logos {
+      display: flex;
+      justify-content: center;
+      gap: 3rem;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .sponsor-pill {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.95rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      color: var(--stone);
+      border: 1px solid rgba(155,143,126,0.25);
+      padding: 0.5rem 1.5rem;
+      opacity: 0.7;
+    }
+    .sponsor-cta-bar {
+      margin-top: 3rem;
+      padding: 2rem;
+      border: 1px solid rgba(201,168,76,0.2);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+    .sponsor-cta-bar p {
+      font-size: 0.95rem;
+      color: rgba(245,239,228,0.65);
+      max-width: 560px;
+      line-height: 1.65;
+    }
+    .btn-sponsor {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      border: 1px solid var(--gold);
+      padding: 0.8rem 1.75rem;
+      text-decoration: none;
+      white-space: nowrap;
+      transition: background 0.2s, color 0.2s;
+      flex-shrink: 0;
+    }
+    .btn-sponsor:hover {
+      background: var(--gold);
+      color: var(--ink);
+    }
+
+    /* ─── FOOTER ──────────────────────────────────────────── */
+    footer {
+      background: #080604;
+      padding: 3.5rem 1.5rem 2rem;
+      text-align: center;
+      border-top: 1px solid rgba(201,168,76,0.1);
+    }
+    .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.75rem;
+      font-weight: 900;
+      color: var(--gold);
+      letter-spacing: 0.04em;
+      margin-bottom: 0.4rem;
+    }
+    .footer-church {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--stone);
+      margin-bottom: 2rem;
+    }
+    .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 2rem;
+      flex-wrap: wrap;
+      margin-bottom: 2.5rem;
+    }
+    .footer-links a {
+      font-family: 'Oswald', sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--stone);
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .footer-links a:hover { color: var(--gold); }
+    .footer-fine {
+      font-size: 0.78rem;
+      color: rgba(155,143,126,0.45);
+      line-height: 1.7;
+    }
+
+    /* ─── LIGHTBOX ────────────────────────────────────────── */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 999;
+      background: rgba(8,6,4,0.96);
+      align-items: center;
+      justify-content: center;
+    }
+    .lightbox.active { display: flex; }
+    .lightbox img {
+      max-width: 90vw;
+      max-height: 90vh;
+      object-fit: contain;
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 1.5rem;
+      right: 2rem;
+      font-size: 1.75rem;
+      color: var(--stone);
+      cursor: pointer;
+      background: none;
+      border: none;
+      line-height: 1;
+      transition: color 0.2s;
+    }
+    .lightbox-close:hover { color: var(--white); }
+
+    /* ─── RESPONSIVE ──────────────────────────────────────── */
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .expect-grid { grid-template-columns: 1fr; }
+      .expect-cards { grid-template-columns: 1fr 1fr; }
+      .details-layout { grid-template-columns: 1fr; }
+      .ticket-box { position: static; }
+      .cause-layout { grid-template-columns: 1fr; }
+      .cause-photo-wrap { display: none; }
+      .sponsor-intro { grid-template-columns: 1fr; }
+      .sponsor-tiers { grid-template-columns: 1fr; }
+      .gallery-mosaic {
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto;
+      }
+      .gm-1,.gm-2,.gm-3,.gm-4,.gm-5,.gm-6,.gm-7,.gm-8 {
+        grid-column: auto;
+        grid-row: auto;
+        height: 200px;
+      }
+      .photo-strip { grid-template-columns: repeat(3, 1fr); }
+      .sponsor-cta-bar { flex-direction: column; align-items: flex-start; }
+    }
+    @media (max-width: 600px) {
+      .expect-cards { grid-template-columns: 1fr; }
+      .hero-badges { gap: 0.75rem; }
+      .photo-strip { grid-template-columns: repeat(2, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a class="nav-logo" href="#">B&B Night</a>
+  <ul class="nav-links">
+    <li><a href="#experience">The Night</a></li>
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#cause">The Cause</a></li>
+    <li><a href="#sponsors">Sponsors</a></li>
+  </ul>
+  <a class="nav-cta" href="https://secure.givelively.org/event/trinity-lutheran-church-villa-park-il/beef-bourbon-night-2026" target="_blank" rel="noopener">Register Now</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Trinity Lutheran Church · Villa Park, IL · Est. 2013</div>
+    <h1 class="hero-title">
+      Men's<br>
+      <em>Beef</em> &amp;<br>
+      <span>Bourbon</span><br>
+      Night
+    </h1>
+    <p class="hero-sub">Every World Whiskey Day — 3rd Saturday in May</p>
+    <div class="hero-badges">
+      <div class="badge">25+ Top-Shelf Bourbons & Whiskeys</div>
+      <div class="badge">Man-Sized Ribeye · Grill It Yourself</div>
+      <div class="badge">13th Annual Event · 2026</div>
+    </div>
+    <div class="hero-btns">
+      <a class="btn-primary" href="https://secure.givelively.org/event/trinity-lutheran-church-villa-park-il/beef-bourbon-night-2026" target="_blank" rel="noopener">Get Your Ticket — $65</a>
+      <a class="btn-ghost" href="#experience">See What's Included</a>
+    </div>
+  </div>
+  <div class="hero-scroll" onclick="document.getElementById('experience').scrollIntoView({behavior:'smooth'})">
+    <span>Scroll</span>
+    <svg width="16" height="24" viewBox="0 0 16 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M8 0V20M1 14l7 7 7-7" stroke="#f5efe4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+</section>
+
+<!-- PHOTO STRIP -->
+<div class="photo-strip">
+  <div class="photo-strip-item"><img src="IMG_5847.jpg" alt="Ribeyes on the grill" loading="lazy"></div>
+  <div class="photo-strip-item"><img src="IMG_5848.jpg" alt="Grilling the steaks" loading="lazy"></div>
+  <div class="photo-strip-item"><img src="IMG_5855.jpg" alt="Men at the grill" loading="lazy"></div>
+  <div class="photo-strip-item"><img src="IMG_5856.jpg" alt="Evening fellowship" loading="lazy"></div>
+  <div class="photo-strip-item"><img src="IMG_5857.jpg" alt="Bourbon selection" loading="lazy"></div>
+</div>
+
+<!-- WHAT TO EXPECT -->
+<section class="expect" id="experience">
+  <div class="container">
+    <div class="section-label">The Experience</div>
+    <h2 class="section-title">One Night.<br><em>No Compromises.</em></h2>
+    <p class="section-body">A legendary evening of fire, fellowship, and fine spirits. Every man grills his own ribeye the way he likes it — while 25+ top-shelf bourbons and whiskeys are there for the tasting all night long.</p>
+  </div>
+
+  <div class="expect-grid" style="margin-top: 3rem;">
+    <div class="expect-photo">
+      <img src="IMG_5845.jpg" alt="Grills firing in the Trinity courtyard" loading="lazy">
+      <div class="expect-photo-overlay"></div>
+      <div class="expect-photo-label">Trinity Lutheran Courtyard · Villa Park, IL</div>
+    </div>
+    <div class="expect-cards">
+      <div class="expect-card">
+        <span class="expect-card-icon">🥩</span>
+        <h3>Your Ribeye, Your Way</h3>
+        <p>A man-sized ribeye is yours to season and grill exactly how you want it — we set up the coals, you own the cook.</p>
+      </div>
+      <div class="expect-card">
+        <span class="expect-card-icon">🥃</span>
+        <h3>25+ Top-Shelf Pours</h3>
+        <p>From Tennessee whiskey classics to rare small-batch bourbons, our curated table is all-you-can-taste all evening.</p>
+      </div>
+      <div class="expect-card">
+        <span class="expect-card-icon">🍽️</span>
+        <h3>All the Fixings</h3>
+        <p>Sides, fixings, and all the accompaniments — everything set up so you can focus on the steak and the conversation.</p>
+      </div>
+      <div class="expect-card">
+        <span class="expect-card-icon">🎟️</span>
+        <h3>Raffle & Fellowship</h3>
+        <p>Every ticket includes a raffle entry for great prizes, but the real prize is a night of genuine brotherhood.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- EVENT DETAILS -->
+<section class="details" id="details">
+  <div class="container">
+    <div class="details-layout">
+      <div>
+        <div class="section-label">Event Details</div>
+        <h2 class="section-title">Men's Beef &amp; <em>Bourbon</em> Night 2026</h2>
+        <dl>
+          <div class="detail-block">
+            <dt>When</dt>
+            <dd>Saturday, May 16, 2026
+              <small>3rd Saturday in May — World Whiskey Day</small>
+            </dd>
+          </div>
+          <div class="detail-block">
+            <dt>Where</dt>
+            <dd>Trinity Lutheran Church
+              <small>Villa Park, Illinois</small>
+            </dd>
+          </div>
+          <div class="detail-block">
+            <dt>What's the night like?</dt>
+            <dd style="font-size:1rem; font-family:'Libre Baskerville',serif; font-weight:400; line-height:1.75; color:rgba(245,239,228,0.7);">
+              Start the evening outside — grab a glass and step up to the grill. Season your ribeye, throw it on the coals, and let the smell of smoke and char do its thing. Inside, the bourbon table is set with 25+ bottles for you to work through at your own pace. Sides, conversation, and a raffle round out a night that men come back to every single year.
+            </dd>
+          </div>
+          <div class="detail-block">
+            <dt>Who's it for?</dt>
+            <dd style="font-size:1rem; font-family:'Libre Baskerville',serif; font-weight:400; line-height:1.75; color:rgba(245,239,228,0.7);">
+              Any man who appreciates great food, great spirits, and great company. Lutheran or not — all are welcome.
+            </dd>
+          </div>
+        </dl>
+      </div>
+      <div>
+        <div class="ticket-box">
+          <div class="ticket-price"><sup>$</sup>65</div>
+          <div class="ticket-per">Per Person · All-Inclusive</div>
+          <ul class="ticket-includes">
+            <li>Man-sized ribeye steak — yours to grill</li>
+            <li>All sides, fixings &amp; accompaniments</li>
+            <li>All-you-can-taste from 25+ bourbons &amp; whiskeys</li>
+            <li>One raffle ticket included</li>
+            <li>50% of proceeds to your local VFW</li>
+            <li>50% of proceeds to Trinity Lutheran Church</li>
+          </ul>
+          <a class="btn-register" href="https://secure.givelively.org/event/trinity-lutheran-church-villa-park-il/beef-bourbon-night-2026" target="_blank" rel="noopener">Register on GiveLively</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery" style="padding-bottom: 0;">
+  <div class="container">
+    <div class="section-label">Photo Gallery</div>
+    <h2 class="section-title">See What You're<br><em>Getting Into</em></h2>
+  </div>
+  <div class="gallery-mosaic" style="margin-top: 2.5rem;">
+    <div class="gallery-item gm-1" onclick="openLightbox('IMG_5845.jpg')">
+      <img src="IMG_5845.jpg" alt="Church courtyard with grills" loading="lazy">
+    </div>
+    <div class="gallery-item gm-2" onclick="openLightbox('IMG_5847.jpg')">
+      <img src="IMG_5847.jpg" alt="Ribeyes on the grill" loading="lazy">
+    </div>
+    <div class="gallery-item gm-3" onclick="openLightbox('IMG_5857.jpg')">
+      <img src="IMG_5857.jpg" alt="Bourbon table" loading="lazy">
+    </div>
+    <div class="gallery-item gm-4" onclick="openLightbox('IMG_5859.jpg')">
+      <img src="IMG_5859.jpg" alt="Men eating outdoors" loading="lazy">
+    </div>
+    <div class="gallery-item gm-5" onclick="openLightbox('IMG_5848.jpg')">
+      <img src="IMG_5848.jpg" alt="Grilling steaks" loading="lazy">
+    </div>
+    <div class="gallery-item gm-6" onclick="openLightbox('IMG_5860.jpg')">
+      <img src="IMG_5860.jpg" alt="Fellowship at dinner" loading="lazy">
+    </div>
+    <div class="gallery-item gm-7" onclick="openLightbox('IMG_5861.jpg')">
+      <img src="IMG_5861.jpg" alt="Men at tables" loading="lazy">
+    </div>
+    <div class="gallery-item gm-8" onclick="openLightbox('IMG_5862.jpg')">
+      <img src="IMG_5862.jpg" alt="The full room" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- CAUSE -->
+<section class="cause" id="cause">
+  <div class="container cause-layout">
+    <div>
+      <div class="section-label">Where the Money Goes</div>
+      <h2 class="section-title">Good Food.<br><em>Better Purpose.</em></h2>
+      <p class="section-body">Every ticket sold puts money toward people who've earned it. Half goes to honor veterans in our community. Half keeps this ministry growing at Trinity.</p>
+      <div class="cause-split">
+        <div class="cause-item">
+          <div class="cause-pct">50%</div>
+          <div class="cause-desc">
+            <h4>Local VFW Post</h4>
+            <p>Supporting the veterans and active service members who protect the freedoms we enjoy every day — including the freedom to grill a ribeye in a church courtyard.</p>
+          </div>
+        </div>
+        <div class="cause-item">
+          <div class="cause-pct">50%</div>
+          <div class="cause-desc">
+            <h4>Trinity Lutheran Church</h4>
+            <p>Funding the men's ministry and church programs that make events like this possible year after year. Now in our 13th year and going strong.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="cause-photo-wrap">
+      <img src="IMG_5839.jpg" alt="Men at the event" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- SPONSORS -->
+<section class="sponsors" id="sponsors">
+  <div class="container">
+    <div class="sponsor-intro">
+      <div>
+        <div class="section-label">Sponsorship</div>
+        <h2 class="section-title">Put Your Brand<br>at the <em>Table</em></h2>
+        <p class="section-body">Reach a room full of men who love to grill, share a drink, and support great causes. Sponsoring Beef &amp; Bourbon Night puts your name in front of our community — and on our tables, our site, and our glasses.</p>
+        <p class="section-body" style="margin-top:1rem;">We're especially looking for <strong style="color:var(--gold);">bourbon &amp; whiskey brands</strong> to contribute bottles for tasting, <strong style="color:var(--gold);">grocery or meat suppliers</strong> for ribeye sourcing, and <strong style="color:var(--gold);">businesses</strong> who want to donate raffle prizes.</p>
+      </div>
+      <div>
+        <div class="sponsor-tiers">
+          <div class="tier">
+            <div class="tier-name">Tier I</div>
+            <div class="tier-title">Flame</div>
+            <div class="tier-price">Custom<small>Contact for pricing</small></div>
+            <ul class="tier-perks">
+              <li>Logo on event signage</li>
+              <li>Name on website</li>
+              <li>Social media mention</li>
+            </ul>
+          </div>
+          <div class="tier featured">
+            <div class="tier-name">Tier II</div>
+            <div class="tier-title">Barrel</div>
+            <div class="tier-price">Custom<small>Contact for pricing</small></div>
+            <ul class="tier-perks">
+              <li>Named bourbon tasting station</li>
+              <li>Premium logo on signage</li>
+              <li>Website feature</li>
+              <li>2 complimentary seats</li>
+            </ul>
+          </div>
+          <div class="tier">
+            <div class="tier-name">Tier III</div>
+            <div class="tier-title">Reserve</div>
+            <div class="tier-price">Custom<small>Contact for pricing</small></div>
+            <ul class="tier-perks">
+              <li>Presenting sponsor recognition</li>
+              <li>Named table or station</li>
+              <li>Logo on all printed materials</li>
+              <li>4 complimentary seats</li>
+              <li>Raffle prize feature</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="current-sponsors">
+      <h3>Thank You to Our Sponsors</h3>
+      <div class="sponsor-logos">
+        <div class="sponsor-pill">LCEF</div>
+        <div class="sponsor-pill">Miller Lite / Charbroil</div>
+      </div>
+    </div>
+
+    <div class="sponsor-cta-bar">
+      <p>Interested in sponsoring, contributing bourbon bottles, donating raffle prizes, or partnering on meat sourcing? We'd love to talk — reach out directly.</p>
+      <a class="btn-sponsor" href="mailto:sgolz1@ameritech.net?subject=Beef%20%26%20Bourbon%20Night%20-%20Sponsorship%20Inquiry">Contact Us to Sponsor</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Beef &amp; Bourbon Night</div>
+  <div class="footer-church">Trinity Lutheran Church · Villa Park, Illinois</div>
+  <div class="footer-links">
+    <a href="#experience">The Night</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#cause">The Cause</a>
+    <a href="#sponsors">Sponsors</a>
+    <a href="https://secure.givelively.org/event/trinity-lutheran-church-villa-park-il/beef-bourbon-night-2026" target="_blank" rel="noopener">Register</a>
+    <a href="mailto:sgolz1@ameritech.net">Contact</a>
+  </div>
+  <p class="footer-fine">
+    Annual Men's Beef &amp; Bourbon Night · Hosted every World Whiskey Day (3rd Saturday in May)<br>
+    &copy; 2026 Trinity Lutheran Church, Villa Park, IL · beefandbourbon.org
+  </p>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+  <img id="lightbox-img" src="" alt="">
+</div>
+
+<script>
+  // NAV scroll effect
+  const nav = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  // Lightbox
+  function openLightbox(src) {
+    document.getElementById('lightbox-img').src = src;
+    document.getElementById('lightbox').classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeLightbox() {
+    document.getElementById('lightbox').classList.remove('active');
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeLightbox();
+  });
+
+  // Scroll reveal
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = '1';
+        entry.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.expect-card, .detail-block, .cause-item, .tier').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(20px)';
+    el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>
